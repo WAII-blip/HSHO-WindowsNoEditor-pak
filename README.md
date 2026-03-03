@@ -1,0 +1,1 @@
+# HSHO-WindowsNoEditor-pak
